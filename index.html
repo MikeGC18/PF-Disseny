@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Multimèdia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header>
+        <h1>La meva Landing Page</h1>
+        <p>Projecte multimèdia M09</p>
+        <nav>
+            <a href="#galeria">Galeria</a>
+            <a href="#video">Vídeo</a>
+            <a href="#audio">Àudio</a>
+            <a href="#contacte">Contacte</a>
+        </nav>
+    </header>
+
+        <h2>Benvingut a la meva web</h2>
+        <p>Aquesta pàgina mostra diferents activitats que he fet en disseny web.</p>
+    
+    <section id="galeria">
+        <h2>Diferències entre SVG i mapa de bits</h2>
+        <h4>En aquesta secció es mostren les diferències
+            entre imatges vectorials (SVG) i imatges de mapa de bits (PNG, JPEG).</h4>
+        <p>
+            Les imatges vectorials estan definides per formes geomètriques i no perden qualitat
+            quan s'amplien. Les imatges de mapa de bits estan formades per píxels i poden perdre qualitat.
+        </p>
+
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner text-center">
+                <div class="carousel-item active">
+                    <h3>Casa</h3>
+                    <div class="carousel-content">
+                        <svg width="200" height="200">
+                            <rect width="200" height="200" fill="skyblue" />
+                            <rect y="150" width="200" height="50" fill="lightgreen" />
+                            <circle cx="30" cy="30" r="15" fill="gold" />
+                            <rect x="50" y="80" width="100" height="70" fill="lightsalmon" />
+                            <polygon points="50,80 100,40 150,80" fill="peru" />
+                            <rect x="90" y="110" width="20" height="40" fill="brown" />
+                            <circle cx="105" cy="130" r="2" fill="yellow" />
+                            <rect x="60" y="95" width="20" height="20" fill="white" />
+                            <rect x="120" y="95" width="20" height="20" fill="white" />
+                        </svg>
+                        <img src="ImagenCasa.png" alt="Imagen de casa">
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <h3>Cotxe</h3>
+                    <div class="carousel-content">
+                    <svg width="200" height="200">
+                        <rect width="200" height="200" fill="#e6e6e6" />
+                        <rect x="40" y="90" width="120" height="40" fill="red" />
+                        <rect x="70" y="65" width="70" height="30" fill="red" />
+                        <rect x="75" y="70" width="25" height="20" fill="lightblue" />
+                        <rect x="105" y="70" width="25" height="20" fill="lightblue" />
+                        <circle cx="70" cy="135" r="15" fill="black" />
+                        <circle cx="130" cy="135" r="15" fill="black" />
+                        <circle cx="70" cy="135" r="7" fill="gray" />
+                        <circle cx="130" cy="135" r="7" fill="gray" />
+                        <rect x="40" y="100" width="5" height="15" fill="yellow" />
+                        <rect x="155" y="100" width="5" height="15" fill="yellow" />
+                    </svg>
+                    <img src="ImagenCoche.png" alt="Imagen de coche">
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <h3>Robot</h3>
+                    <div class="carousel-content">
+                    <svg width="200" height="200">
+                        <rect width="200" height="200" fill="#e6e6e6" />
+                        <rect x="60" y="20" width="80" height="50" rx="10" fill="silver" />
+                        <line x1="100" y1="20" x2="100" y2="5" stroke="gray" stroke-width="3" />
+                        <circle cx="100" cy="5" r="5" fill="red" />
+                        <circle cx="80" cy="45" r="8" fill="lime" />
+                        <circle cx="120" cy="45" r="8" fill="lime" />
+                        <rect x="70" y="80" width="60" height="70" fill="silver" />
+                        <circle cx="100" cy="100" r="5" fill="red" />
+                        <circle cx="100" cy="115" r="5" fill="green" />
+                        <circle cx="100" cy="130" r="5" fill="blue" />
+                        <rect x="40" y="90" width="30" height="10" fill="gray" />
+                        <rect x="130" y="90" width="30" height="10" fill="gray" />
+                    </svg>
+                    <img src="ImagenRobot.png" alt="Imagen de robot">
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section id="video">
+        <h2>Vídeo</h2>
+        <h5>
+            Aquest projecte mostra la creació i edició d'un vídeo amb Kdenlive, aplicant
+            tècniques de transicions i efectes visuals.
+        </h5>
+                <h3>Transicions i efectes</h3>
+                <ul>
+                    <li>Fundits a negre</li>
+                    <li>Esvaïts</li>
+                    <li>Textos entre clips</li>
+                    <li>Efectes de so</li>
+                </ul>
+        <video controls>
+            <source src="Videodefinitivo.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <section id="audio">
+        <h2>Àudio</h2>
+        <h4>En aquesta secció es mostren diferents formats d’àudio i les seves característiques.</h4>
+        <div class="audios container">
+            <article class="audio-card">
+                <h3>Àudio MP3 - 170-210 kbps</h3>
+            
+                <audio id="audio-mp3" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.mp3" type="audio/mpeg">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-mp3')">Play</button>
+                    <button onclick="pauseAudio('audio-mp3')">Pause</button>
+                    <button onclick="stopAudio('audio-mp3')">Stop</button>
+            
+                    <button onclick="rewindAudio('audio-mp3')">-5s</button>
+                    <button onclick="forwardAudio('audio-mp3')">+5s</button>
+            
+                    <button onclick="volumeUp('audio-mp3')">+</button>
+                    <button onclick="volumeDown('audio-mp3')">-</button>
+            
+                    <button onclick="muteAudio('audio-mp3')">Mute</button>
+                </div>
+            </article>
+            
+            <article class="audio-card">
+                <h3>Àudio WAV</h3>
+            
+                <audio id="audio-wav" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.wav" type="audio/wav">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-wav')">Play</button>
+                    <button onclick="pauseAudio('audio-wav')">Pause</button>
+                    <button onclick="stopAudio('audio-wav')">Stop</button>
+                    <button onclick="rewindAudio('audio-wav')">-5s</button>
+                    <button onclick="forwardAudio('audio-wav')">+5s</button>
+                    <button onclick="volumeUp('audio-wav')">+</button>
+                    <button onclick="volumeDown('audio-wav')">-</button>
+                    <button onclick="muteAudio('audio-wav')">Mute</button>
+                </div>
+            </article>
+            
+            
+            <article class="audio-card">
+                <h3>Àudio OGG</h3>
+            
+                <audio id="audio-ogg" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.ogg" type="audio/ogg">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-ogg')">Play</button>
+                    <button onclick="pauseAudio('audio-ogg')">Pause</button>
+                    <button onclick="stopAudio('audio-ogg')">Stop</button>
+            
+                    <button onclick="rewindAudio('audio-ogg')">-5s</button>
+                    <button onclick="forwardAudio('audio-ogg')">+5s</button>
+            
+                    <button onclick="volumeUp('audio-ogg')">+</button>
+                    <button onclick="volumeDown('audio-ogg')">-</button>
+            
+                    <button onclick="muteAudio('audio-ogg')">Mute</button>
+                </div>
+            </article>
+            
+            
+            <article class="audio-card">
+                <h3>Àudio FLAC</h3>
+            
+                <audio id="audio-flac" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.flac" type="audio/flac">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-flac')">Play</button>
+                    <button onclick="pauseAudio('audio-flac')">Pause</button>
+                    <button onclick="stopAudio('audio-flac')">Stop</button>
+            
+                    <button onclick="rewindAudio('audio-flac')">-5s</button>
+                    <button onclick="forwardAudio('audio-flac')">+5s</button>
+            
+                    <button onclick="volumeUp('audio-flac')">+</button>
+                    <button onclick="volumeDown('audio-flac')">-</button>
+            
+                    <button onclick="muteAudio('audio-flac')">Mute</button>
+                </div>
+            </article>
+            
+            
+            <article class="audio-card">
+                <h3>Àudio AAC</h3>
+            
+                <audio id="audio-aac" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.aac" type="audio/aac">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-aac')">Play</button>
+                    <button onclick="pauseAudio('audio-aac')">Pause</button>
+                    <button onclick="stopAudio('audio-aac')">Stop</button>
+            
+                    <button onclick="rewindAudio('audio-aac')">-5s</button>
+                    <button onclick="forwardAudio('audio-aac')">+5s</button>
+            
+                    <button onclick="volumeUp('audio-aac')">+</button>
+                    <button onclick="volumeDown('audio-aac')">-</button>
+            
+                    <button onclick="muteAudio('audio-aac')">Mute</button>
+                </div>
+            </article>
+            
+            
+            <article class="audio-card">
+                <h3>Àudio ALAC</h3>
+            
+                <audio id="audio-alac" controls>
+                    <source src="audios/Mr. Sandman - The Chordettes.m4a" type="audio/mp4">
+                </audio>
+            
+                <div class="controls">
+                    <button onclick="playAudio('audio-alac')">Play</button>
+                    <button onclick="pauseAudio('audio-alac')">Pause</button>
+                    <button onclick="stopAudio('audio-alac')">Stop</button>
+            
+                    <button onclick="rewindAudio('audio-alac')">-5s</button>
+                    <button onclick="forwardAudio('audio-alac')">+5s</button>
+            
+                    <button onclick="volumeUp('audio-alac')">+</button>
+                    <button onclick="volumeDown('audio-alac')">-</button>
+            
+                    <button onclick="muteAudio('audio-alac')">Mute</button>
+                </div>
+            </article>
+        </div>
+
+        <section class="table-section">
+            <h2>Taula comparativa</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Format</th>
+                        <th>Compressió / Bitrate</th>
+                        <th>Mida del fitxer</th>
+                        <th>Qualitat d’àudio</th>
+                        <th>Cas d’ús habitual</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>MP3</td>
+                        <td>170–210 kbps (pèrdua)</td>
+                        <td>Petita</td>
+                        <td>Bona</td>
+                        <td>Web, streaming</td>
+                    </tr>
+                    <tr>
+                        <td>WAV</td>
+                        <td>Sense compressió</td>
+                        <td>Molt gran</td>
+                        <td>Molt alta</td>
+                        <td>Edició professional</td>
+                    </tr>
+                    <tr>
+                        <td>OGG</td>
+                        <td>Variable (pèrdua)</td>
+                        <td>Mitjana</td>
+                        <td>Alta</td>
+                        <td>Web, lliure</td>
+                    </tr>
+                    <tr>
+                        <td>FLAC</td>
+                        <td>Sense pèrdua</td>
+                        <td>Gran</td>
+                        <td>Molt alta</td>
+                        <td>Alta fidelitat</td>
+                    </tr>
+                    <tr>
+                        <td>AAC</td>
+                        <td>Compressió amb pèrdua</td>
+                        <td>Petita</td>
+                        <td>Alta</td>
+                        <td>Streaming mòbil</td>
+                    </tr>
+                    <tr>
+                        <td>ALAC</td>
+                        <td>Sense pèrdua</td>
+                        <td>Gran</td>
+                        <td>Molt alta</td>
+                        <td>Apple, alta qualitat</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </section>
+
+    <section id="contacte">
+        <h2>Formulari de contacte</h2>
+        <form id="formulari">
+            <input type="text" placeholder="Nom" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Missatge" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Mike - Projecte M09</p>
+    
+        <h5>Xarxes socials</h5>
+    
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>
